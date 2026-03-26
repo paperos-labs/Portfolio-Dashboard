@@ -1,0 +1,21 @@
+# Node
+node_modules/
+dist/
+.env
+.env.local
+*.log
+
+# Go
+cmd/portfolio-api/*.exe
+cmd/portfolio-api/portfolio-api
+cmd/portfolio-api/*.log
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
